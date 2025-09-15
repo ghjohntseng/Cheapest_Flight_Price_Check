@@ -1,0 +1,11 @@
+airline,flight_number,departure_time,arrival_time,duration,stops,price,currency,departure_airport,arrival_airport,source
+Air Canada,AC701,06:00,07:35,PT1H35M,Direct,343.31,USD,LGA,YYZ,Amadeus API
+Air Canada,AC701,06:00,07:35,PT1H35M,Direct,343.31,USD,LGA,YYZ,Amadeus API
+Air Canada,AC701,06:00,07:35,PT1H35M,Direct,343.31,USD,LGA,YYZ,Amadeus API
+Air Canada,AC701,06:00,07:35,PT1H35M,Direct,343.31,USD,LGA,YYZ,Amadeus API
+Air Canada,AC701,06:00,07:35,PT1H35M,Direct,343.31,USD,LGA,YYZ,Amadeus API
+Air Canada,AC701,06:00,07:35,PT1H35M,Direct,343.31,USD,LGA,YYZ,Amadeus API
+Air Canada,AC701,06:00,07:35,PT1H35M,Direct,343.31,USD,LGA,YYZ,Amadeus API
+Air Canada,AC701,06:00,07:35,PT1H35M,Direct,343.31,USD,LGA,YYZ,Amadeus API
+Air Canada,AC8983,07:25,09:00,PT1H35M,Direct,343.31,USD,LGA,YYZ,Amadeus API
+Air Canada,AC8983,07:25,09:00,PT1H35M,Direct,343.31,USD,LGA,YYZ,Amadeus API
